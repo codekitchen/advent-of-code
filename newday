@@ -3,5 +3,5 @@
 year=${2:-$(date "+%Y")}
 mkdir -p ./$year
 cp -r ./template ./$year/${1:?specify day}
-mv $year/$1/template.py $year/$1/$1.py
-code -r $year/$1/$1.py
+mv $year/$1/template.py $year/$1/day$1.py
+code -r $year/$1/day$1.py
